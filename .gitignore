@@ -6,3 +6,10 @@ AGENT_MEMORY_OPTIMIZATION_PLAN.md
 更新计划.txt
 CF优选IP实施方案.md
 tmp
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
